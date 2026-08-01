@@ -1,93 +1,160 @@
 <div align="center">
-  <img src="https://media.giphy.com/media/YQitE4YNQxWuOlsWEf/giphy.gif" alt="Hacker Code Fast" width="100%" height="250" style="border-radius: 10px; border: 2px solid #00FF00; object-fit: cover;"/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=39FF14&center=true&vCenter=true&width=800&lines=whoami;Sohan+Sardar;Penetration+Tester+%7C+CEH;Securing+Systems.+Breaking+Assumptions.+Building+Trust." alt="Typing SVG" />
+
 </div>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/-Dhaka%2C%20Bangladesh-000000?style=flat-square&logo=googlemaps&logoColor=39FF14" />
+  <img src="https://img.shields.io/badge/-CEH%20Certified-000000?style=flat-square&logo=hackaday&logoColor=39FF14" />
+  <img src="https://komarev.com/ghpvc/?username=defsohan&style=flat-square&color=39FF14&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
+
+<p align="center">
+  <a href="mailto:sohanflc2005@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=39FF14" /></a>
+  <a href="https://linkedin.com/in/defsohan"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=39FF14" /></a>
+  <a href="https://fiverr.com/sohan_sardar"><img src="https://img.shields.io/badge/Fiverr-000000?style=for-the-badge&logo=fiverr&logoColor=39FF14" /></a>
+</p>
+
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00FF00&center=true&vCenter=true&width=800&lines=Access+Granted...;Welcome+to+the+mainframe,+I'm+Sohan+Sardar;Cybersecurity+%26+Networking+Engineer;VAPT+%7C+Malware+Analysis+%7C+Threat+Hunting;Securing+the+network,+one+node+at+a+time..." alt="Typing SVG" />
-  </a>
+  <img src="https://user-images.githubusercontent.com/73097560/115834471-2736b680-a42e-11eb-8139-6cb56fb086fb.gif" width="100%">
 </div>
 
+## whoami
+
+```
+
+> cat about_me.txt
+
+Penetration Tester and CEH-certified security professional, currently
+studying Computer Science & Technology at Daffodil Polytechnic Institute.
+
+Trained in cybersecurity & networking at Goinnover Limited, and working
+as a penetration tester with Arena Web Security.
+
+Focused on web application security, vulnerability assessment & penetration
+testing (VAPT), and helping small businesses secure their infrastructure —
+including freelance security & WordPress hardening work.
+
+> status --current
+[+] Hunting for vulnerabilities.
+[+] Studying offensive security, one CVE at a time.
+
+```
+
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834471-2736b680-a42e-11eb-8139-6cb56fb086fb.gif" alt="animated divider" width="100%">
+  <img src="https://user-images.githubusercontent.com/73097560/115834471-2736b680-a42e-11eb-8139-6cb56fb086fb.gif" width="100%">
 </div>
 
+## Arsenal
+
+**Security Tools**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Burp_Suite-000000?style=for-the-badge&logo=burpsuite&logoColor=39FF14" />
+  <img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logo=nmap&logoColor=39FF14" />
+  <img src="https://img.shields.io/badge/Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=39FF14" />
+  <img src="https://img.shields.io/badge/Metasploit-000000?style=for-the-badge&logo=metasploit&logoColor=39FF14" />
+  <img src="https://img.shields.io/badge/SQLmap-000000?style=for-the-badge&logo=linux&logoColor=39FF14" />
+  <img src="https://img.shields.io/badge/Nikto-000000?style=for-the-badge&logo=linux&logoColor=39FF14" />
+  <img src="https://img.shields.io/badge/John_the_Ripper-000000?style=for-the-badge&logo=linux&logoColor=39FF14" />
+  <img src="https://img.shields.io/badge/Hashcat-000000?style=for-the-badge&logo=hashcat&logoColor=39FF14" />
+  <img src="https://img.shields.io/badge/Netcat-000000?style=for-the-badge&logo=gnu-bash&logoColor=39FF14" />
+</p>
+
+**Operating System**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Kali_Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=39FF14" />
+  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=39FF14" />
+  <img src="https://img.shields.io/badge/Windows-000000?style=for-the-badge&logo=windows&logoColor=39FF14" />
+</p>
+
 <div align="center">
-  <a href="mailto:sohanflc2005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-sohanflc2005@gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=00FF00&borderColor=00FF00" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/defsohan/">
-    <img src="https://img.shields.io/badge/LinkedIn-Sohan%20Sardar-000000?style=for-the-badge&logo=linkedin&logoColor=00FF00&borderColor=00FF00" alt="LinkedIn" />
-  </a>
+  <img src="https://user-images.githubusercontent.com/73097560/115834471-2736b680-a42e-11eb-8139-6cb56fb086fb.gif" width="100%">
 </div>
 
-<br>
+## Focus Areas
+
+| Domain | Details |
+|---|---|
+| Web Application Security | OWASP Top 10, manual & automated testing, Burp Suite workflows |
+| Penetration Testing | Black-box / grey-box engagements, exploitation & reporting |
+| Vulnerability Assessment (VAPT) | Scoping, scanning, CVSS-based risk rating, client reporting |
+| Network Security | Recon, enumeration, service/host analysis with Nmap & Wireshark |
+| WordPress Security | Malware removal, blacklist cleanup, hardening |
+| Credential Auditing | Password strength testing with John the Ripper / Hashcat |
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=16&pause=700&color=00FF00&center=true&vCenter=true&width=800&lines=[*]+Initializing+Nmap+Scan...;[+]+Discovered+open+port+80%2Ftcp;[*]+Launching+Metasploit+Payload...;[+]+Access+Granted.+Root+shell+spawned." alt="Typing SVG Scan" />
-  </a>
+  <img src="https://user-images.githubusercontent.com/73097560/115834471-2736b680-a42e-11eb-8139-6cb56fb086fb.gif" width="100%">
 </div>
 
-<br>
+## Certifications & Training
 
-<table border="0" align="center" style="border-collapse: collapse; background-color: transparent;">
-  <tr>
-    <td align="center" width="30%">
-      <img src="https://media.giphy.com/media/26tn33aiTi1jIGsO4/giphy.gif" alt="Hacker Typing" width="100%" style="border-radius: 10px; border: 2px solid #00FF00;"/>
-    </td>
-    <td width="70%" align="left">
-      <div style="background-color: #0b0f19; padding: 20px; border-radius: 10px; border: 1px solid #00FF00; font-family: 'Fira Code', monospace; color: #00FF00;">
-        <span style="color:#ffffff;">user@defsohan:~$</span> whoami<br>
-        Sohan Sardar<br><br>
-        <span style="color:#ffffff;">user@defsohan:~$</span> cat about_me.txt<br>
-        I am a Cybersecurity and Networking Engineer specializing in Vulnerability Assessment, Penetration Testing (VAPT), malware removal, and building resilient network architectures.<br><br>
-        <span style="color:#ffffff;">user@defsohan:~$</span> ./status.sh<br>
-        [+] Status: Hunting for vulnerabilities...<br>
-        [+] Focus: Offensive Security & Network Hardening
-      </div>
-    </td>
-  </tr>
-</table>
+<p align="left">
+  <img src="https://img.shields.io/badge/Certified_Ethical_Hacker_(CEH)-000000?style=for-the-badge&logo=cyberdefenders&logoColor=39FF14" />
+  <img src="https://img.shields.io/badge/Goinnover_Limited-Cybersecurity_%26_Networking-000000?style=for-the-badge&logo=cisco&logoColor=39FF14" />
+</p>
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834471-2736b680-a42e-11eb-8139-6cb56fb086fb.gif" alt="animated divider" width="100%">
+  <img src="https://user-images.githubusercontent.com/73097560/115834471-2736b680-a42e-11eb-8139-6cb56fb086fb.gif" width="100%">
 </div>
 
-<h2 align="center"> ▓▒░ [ ARSENAL & TECHNOLOGIES ] ░▒▓ </h2>
-<div align="center">
-  <img src="https://media.giphy.com/media/o0vwzuFwCGAFO/giphy.gif" alt="Radar Scanning" width="70" style="vertical-align: middle; margin-right: 15px; border-radius: 50%; border: 2px solid #00FF00;"/>
-  <img src="https://img.shields.io/badge/Burp_Suite_Pro-000000?style=for-the-badge&logo=burpsuite&logoColor=00FF00&borderColor=00FF00" alt="Burp Suite Pro" />
-  <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=00FF00&borderColor=00FF00" alt="Splunk" />
-  <img src="https://img.shields.io/badge/CrowdStrike-000000?style=for-the-badge&logo=crowdstrike&logoColor=00FF00&borderColor=00FF00" alt="CrowdStrike" />
-  <br><br>
-  <img src="https://img.shields.io/badge/Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=00FF00&borderColor=00FF00" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Metasploit-000000?style=for-the-badge&logo=metasploit&logoColor=00FF00&borderColor=00FF00" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logo=nmap&logoColor=00FF00&borderColor=00FF00" alt="Nmap" />
-  <img src="https://img.shields.io/badge/SQLmap-000000?style=for-the-badge&logo=linux&logoColor=00FF00&borderColor=00FF00" alt="SQLmap" />
-</div>
+## Featured Work
+
+> Repositories will be pinned here as they're published.
+
+<!--
+### [Project Name]
+Short description of the project.
+**Stack:** tool, tool, tool
+**Repo:** link
+-->
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834471-2736b680-a42e-11eb-8139-6cb56fb086fb.gif" alt="animated divider" width="100%">
+  <img src="https://user-images.githubusercontent.com/73097560/115834471-2736b680-a42e-11eb-8139-6cb56fb086fb.gif" width="100%">
 </div>
 
-<h2 align="center"> ▓▒░ [ TRAINING & CERTIFICATIONS ] ░▒▓ </h2>
-<div align="center">
-  <img src="https://img.shields.io/badge/Arena_Web_Security-Cybersecurity_%26_Ethical_Hacking-000000?style=for-the-badge&logo=hackthebox&logoColor=00FF00&borderColor=00FF00" alt="Arena Web Security" />
-</div>
+## Services
+
+- Web Application Penetration Testing
+- Vulnerability Assessment & Penetration Testing (VAPT)
+- WordPress Malware Removal & Hardening
+- Network Security Testing
+- Security Consultation
+
+*Available for freelance engagements via [Fiverr](https://fiverr.com/sohan_sardar).*
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834471-2736b680-a42e-11eb-8139-6cb56fb086fb.gif" alt="animated divider" width="100%">
+  <img src="https://user-images.githubusercontent.com/73097560/115834471-2736b680-a42e-11eb-8139-6cb56fb086fb.gif" width="100%">
 </div>
 
-<h2 align="center"> ▓▒░ [ TELEMETRY ] ░▒▓ </h2>
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=defsohan&show_icons=true&bg_color=000000&title_color=39FF14&icon_color=39FF14&text_color=ffffff&hide_border=true" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=defsohan&background=000000&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideNums=ffffff&sideLabels=ffffff&dates=a0a0a0&hide_border=true" height="165" />
+</p>
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=defsohan&show_icons=true&bg_color=000000&title_color=00FF00&icon_color=00FF00&text_color=ffffff&hide_border=true" alt="GitHub Stats" />
-  <br><br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=defsohan&background=000000&ring=00FF00&fire=00FF00&currStreakLabel=00FF00&currStreakNum=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=a0a0a0&hide_border=true" alt="GitHub Streak" />
+  <img src="https://user-images.githubusercontent.com/73097560/115834471-2736b680-a42e-11eb-8139-6cb56fb086fb.gif" width="100%">
 </div>
 
-<br>
+## Connect
+
+<p align="center">
+  <a href="mailto:sohanflc2005@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=39FF14" /></a>
+  <a href="https://linkedin.com/in/defsohan"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=39FF14" /></a>
+  <a href="https://fiverr.com/sohan_sardar"><img src="https://img.shields.io/badge/Fiverr-000000?style=for-the-badge&logo=fiverr&logoColor=39FF14" /></a>
+</p>
+
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284157-b01eb1fa-68a8-4eb7-a7eb-2f085750bfce.gif" alt="Spinning Cyber Globe" width="180" />
+
+```
+> mission
+Hack ethically. Defend relentlessly.
+```
+
+**Thanks for visiting my profile.**
+
 </div>
